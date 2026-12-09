@@ -12,7 +12,7 @@ public class WitherGolemSpawnFix {
 
     public WitherGolemSpawnFix(ModContainer modContainer) {
 
-        modContainer.registerConfig(ModConfig.Type.SERVER, ConfigBuilder.SERVER_SPEC);
+        modContainer.registerConfig(ModConfig.Type.SYNCED, ConfigBuilder.SERVER_SPEC);
 
     }
 }
