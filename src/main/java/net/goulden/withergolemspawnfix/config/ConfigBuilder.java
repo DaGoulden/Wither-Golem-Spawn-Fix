@@ -23,19 +23,19 @@ public class ConfigBuilder {
         Server(ModConfigSpec.Builder builder) {
 
             witherPatternFix = builder
-                    .comment("Does the Wither have his structure pattern fixed?")
+                    .comment(" Wither structure pattern fix")
                     .define("witherPatternFix", true);
 
             golemPatternFix = builder
-                    .comment("Does the Golem have his structure pattern fixed?")
+                    .comment(" Golem structure pattern fix")
                     .define("golemPatternFix", true);
 
             golemSpawnTeleporter = builder
-                    .comment("Does the Golem teleport to a safer location when spawned?")
+                    .comment(" Golem teleport to a safer location when spawned")
                     .define("golemSpawnTeleporter", true);
 
             golemSpawnBlockBreaker = builder
-                    .comment("Does the Golem break blocks that can suffocate him when spawned?")
+                    .comment(" Golem can break blocks that would suffocate him when spawned")
                     .define("golemSpawnBlockBreaker", true);
 
         }
